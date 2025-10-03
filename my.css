@@ -1,0 +1,186 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            grid-template-areas: "sidebar main";
+            gap: 0;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #5C5470;
+            color: #efeee5;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .main-content {
+            grid-area: main;
+            background-color: #DBD8E3;
+            color: #274546;
+            padding: 50px;
+        }
+
+        .image {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 25%;
+            border: 5px solid #DBD8E3;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #efeee5;
+        }
+
+        h3 {
+            text-align: center;
+            border-bottom: 2px solid #393e46;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+        }
+
+        .sidebar h3 {
+            border-bottom-color: #DBD8E3;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #9ea59e;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #274546;
+        }
+
+        th {
+            background-color: #5C5470;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(0, 173, 181, 0.2);
+        }
+
+        tr:nth-child(odd) {
+            background-color: rgba(0, 173, 181, 0.4);
+        }
+
+        ul {
+            list-style-type: none;
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .references li {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+        }
+
+        a {
+            color: #DBD8E3;
+        }
+
+        .main-content a {
+            color: #274546;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .skill-item {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+                grid-template-areas: 
+                    "sidebar"
+                    "main";
+            }
+            
+            .sidebar, .main-content {
+                padding: 30px;
+            }
+            
+            table {
+                font-size: 14px;
+            }
+            
+            img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            
+            .sidebar, .main-content {
+                padding: 20px;
+            }
+            
+            table {
+                font-size: 12px;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
